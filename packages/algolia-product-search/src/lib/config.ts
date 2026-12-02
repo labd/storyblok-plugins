@@ -12,4 +12,5 @@ export const FACETS = {
 
 export const LIMITS = {
 	maxProducts: 30,
+	maxCategoryValues: 1000,
 } as const;

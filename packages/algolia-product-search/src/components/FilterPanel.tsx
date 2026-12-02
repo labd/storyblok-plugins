@@ -3,7 +3,7 @@ import {
 	RefinementList,
 	ToggleRefinement,
 } from "react-instantsearch";
-import { FACETS } from "../lib/config";
+import { FACETS, LIMITS } from "../lib/config";
 import "./FilterPanel.css";
 
 export const FilterPanel = () => {
@@ -13,7 +13,7 @@ export const FilterPanel = () => {
 				<h3>Category</h3>
 				<HierarchicalMenu
 					attributes={[...FACETS.hierarchicalCategories]}
-					showMore
+					limit={LIMITS.maxCategoryValues}
 				/>
 			</div>
 
