@@ -13,8 +13,7 @@ export const FilterPanel = () => {
 				<h3>Category</h3>
 				<HierarchicalMenu
 					attributes={[...FACETS.hierarchicalCategories]}
-					showMore
-					showMoreLimit={LIMITS.maxCategoryValues}
+					limit={LIMITS.maxCategoryValues}
 				/>
 			</div>
 
